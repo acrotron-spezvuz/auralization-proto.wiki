@@ -23,4 +23,4 @@ Solution configured for dependency build, so when you build API project the NAF 
 ### Deploy
 Publish Auralization.API by the wizard to an any folder or use command prompt `dotnet publish -c Release -o <location>`
 Make a zip archive from the published files.
-Follow instructions form the "Deploy to AWS" page  
+Follow instructions form the [[Deploy to AWS|Deploy-to-AWS]] page  
