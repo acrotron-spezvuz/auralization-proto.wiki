@@ -19,7 +19,7 @@ Example:
 `[DllImport("NAFLib", CallingConvention = CallingConvention.StdCall, EntryPoint = "@@Auralization@@_0134231")]` 
 
 ### Configuration  
-There are two configuration files in the project, _appsettings.json_ and _appsettings.Development.json_ for production and development respectively. These files contains configuration for logs and CORS. **AllowedOrigins** is for CORS and it is an array, so you can add as many origins as you want.
+There are two configuration files in the project, _appsettings.json_ and _appsettings.Development.json_ for production and development respectively. These files contains configuration for logs and CORS. **AllowedOrigins** is for CORS and it is an array, so you can add as many origins as you want. In production config add an URL of deployed Auralization.SPA app.
 
 ### Build
 Solution configured for dependency build, so when you build API project the NAF project will build too. 
