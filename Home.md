@@ -9,3 +9,5 @@ Welcome to the auralization-proto wiki!
 [[Deploy Application to AWS]]
 
 [[Step by Step Deployment to AWS]]
+
+[[Start and Stop EB Application]]
