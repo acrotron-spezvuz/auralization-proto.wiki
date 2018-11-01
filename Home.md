@@ -4,4 +4,6 @@ Welcome to the auralization-proto wiki!
 
 [[UI Component|UI-Component]]
 
-[[Deploy to AWS|Deploy-Application-to-AWS]]
+[[Deploy Application to AWS|Deploy-Application-to-AWS]]
+
+[[Step by Step Deployment to AWS]]
