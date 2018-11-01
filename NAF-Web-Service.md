@@ -18,10 +18,12 @@ Then change method name `Auralization` to the right one or use attribute paramet
 Example:  
 `[DllImport("NAFLib", CallingConvention = CallingConvention.StdCall, EntryPoint = "@@Auralization@@_0134231")]` 
 
+### Configuration  
+There are two configuration files in the project, _appsettings.json_ and _appsettings.Development.json_ for production and development respectively. These files contains configuration for logs and CORS. **AllowedOrigins** is for CORS and it is an array, so you can add origins to it as many as you want. 
+
 ### Build
 Solution configured for dependency build, so when you build API project the NAF project will build too. 
 
 ### Deploy
 Publish Auralization.API by the wizard to an any folder or use command prompt `dotnet publish -c Release -o <location>`
-Make a zip archive from the published files.
-Follow instructions form the [[Deploy Application to AWS|Deploy-Application-to-AWS]] page. 
+Make a zip archive from the published files. Follow instructions form the [[Deploy Application to AWS|Deploy-Application-to-AWS]] page. 
