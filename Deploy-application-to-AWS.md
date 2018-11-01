@@ -7,7 +7,7 @@ You should be signed in to AWS console
 3. Add Environment, select "Web Server Environment"
 4. Set Environment name and Domain, check it
 5. Select "Windows platform IIS 10"
-6. Upload zipped web application, published by the wizard or by command line to the folder 
+6. Upload zipped web application or choose "Sample Project" 
 7. Push "Configure more options"
 9. Capacity, Environment type, Instances, EC2 instance type etc ...: choose what you want (I've choose "Low cost (Free Tier eligible)" and add key-value pair in the security section)
 10. Push "Create Environment"
