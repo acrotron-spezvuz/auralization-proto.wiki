@@ -1,7 +1,10 @@
 ### Requirements
 At least Visual Studio 2017 Community Edition configured for C++ and Web development:
-* Desktop development with C++
-* ASP.Net web development  
+* Desktop development with C++ (red arrow, left side of the image below)
+* ASP.Net web development (red arrow, left side of the image below)
+
+All required components are checked for both C++ and Web development (right side of the image below).  
+Make sure the **C++\CLI** component is checked.
 ![Installed Components](https://content.screencast.com/users/DoctorBishop/folders/Jing/media/6ae75fbf-40ed-42a0-9a94-78911faa82bc/2018-11-06_0000.png)
 
 ### Debug  
