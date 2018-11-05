@@ -6,6 +6,8 @@ Welcome to the auralization-proto wiki!
 
 [[Integration of UI Component and NAF web Service]]
 
+[[Set up a development environment and debug]]
+
 [[Deploy Application to AWS]]
 
 [[Step by Step Deployment to AWS]]
