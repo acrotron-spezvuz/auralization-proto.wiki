@@ -23,11 +23,11 @@
 **AllowedOrigins** is for _CORS_, it is a list of domains as shown above. Only allowed domains can make a cross-domain requests to the api. Basically this list contain only one item: an **URL** of the **SPA** project without trailing slash '/'. Example: 
 1. Production configuration: 
 `"AllowedOrigins": [
-    "http://auralization.us-east-1.elasticbeanstalk.com"
-  ]`
+    "http://auralization.us-east-1.elasticbeanstalk.com"]`
 2. Development configuration:
 `"AllowedOrigins": [
     "https://localhost:44395"]`
+3. Standalone IIS configuration depends on selected domain names.
 
 ## SPA
 ### Endpoints
@@ -48,3 +48,4 @@
 1. production configuration:  
 `"AuralizaitionEndpoint": "http://auralization-api.us-east-1.elasticbeanstalk.com/api/Auralizarion"`
 2. Development configuration: `"AuralizaitionEndpoint": "https://localhost:44321/api/Auralizarion"`
+3. Standalone IIS configuration depends on selected domain names.
