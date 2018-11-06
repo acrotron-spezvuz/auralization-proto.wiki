@@ -17,9 +17,10 @@ Every time after publishing to local IIS (into some folder), configuration shoul
 To avoid manual configuration editing (when some important values can be changed and pushed to the repo) let's prepare our own local configuration. 
 
 1. Set an environment variable globally:  
-Open the **Control Panel > System > Advanced system settings** and add or edit the **ASPNETCORE_ENVIRONMENT** value: **Staging**
+* Open the **Control Panel > System > Advanced system settings** and add or edit the **ASPNETCORE_ENVIRONMENT** value: **Staging**
 ![ASPNETCORE_ENVIRONMENT value](https://content.screencast.com/users/DoctorBishop/folders/Jing/media/58681df1-7259-4b3a-b9f6-d64caae93292/2018-11-06_0225.png)   
 More about [Using multiple environments in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-2.1). Useful for CI/CD with ASP.Net core.
+* Reboot Windows
 
 2. Add additional _appsetting.Staging.json_ to both SPA and API projects:
 * Right click on the project **> Add new > App Setting File**
@@ -53,8 +54,8 @@ Open _appsetting.Staging.json_ in **API** project and edit it:
 `"AllowedOrigins": [  
     "http://localhost:8080",  
     "http://127.0.0.1:8080"  
-  ]`
-![API: staging config](https://content.screencast.com/users/DoctorBishop/folders/Jing/media/e7b0db3a-e813-4e3a-8029-c24a896c370f/2018-11-06_0326.png)
+  ]`  
+![API: staging config](https://content.screencast.com/users/DoctorBishop/folders/Jing/media/e7b0db3a-e813-4e3a-8029-c24a896c370f/2018-11-06_0326.png)  
 Save it and Publish **API** again.
 
 Done.
