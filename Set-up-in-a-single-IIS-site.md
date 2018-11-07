@@ -2,7 +2,7 @@
 Updates for more flexible deploy are committed to the repository
 
 ### Prepare  
-Staging environment will be used for all next steps to avoid production configuration changes. How to configure environment: [[Set-up-local-IIS-environment]]
+Staging environment will be used for all next steps to avoid production configuration changes. How to configure environment: [[Set up local IIS environment]]
 * API project will have _api_ alias and http://localhost/api url with auralization endpoint http://localhost/api/api/auralization.
 * SPA project will have _spa_ alias and http://localhost/spa url.
 
