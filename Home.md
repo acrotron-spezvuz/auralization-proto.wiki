@@ -11,3 +11,4 @@ Welcome to the auralization-proto wiki!
 9. [[Step by Step Deployment to AWS]]  
 10. [[Start and Stop EB Application]]  
 11. [[Maps]]
+12. [[Elastic Beanstalk Cost]]
